@@ -170,7 +170,7 @@
     if (!Ctx) return null;
     const ctx = new Ctx();
     const master = ctx.createGain();
-    master.gain.value = Number(volumeControl.value)/100 * 0.22;
+    master.gain.value = Number(volumeControl.value)/100 * 1.3;
     master.connect(ctx.destination);
 
     // Soft wind: filtered noise, intentionally very quiet.
