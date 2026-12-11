@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f0df">
+  <meta name="description" content="A Vida Em Versos — um jardim de poesias, contos e pequenas descobertas.">
+  <title>A Vida Em Versos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header">
+    <a class="brand" href="/" data-link aria-label="A Vida Em Versos — página inicial">
+      <svg class="brand-mark" viewBox="0 0 330 72" role="img" aria-labelledby="brandTitle">
+        <title id="brandTitle">A Vida Em Versos</title>
+        <path d="M7 59 C27 57 28 24 48 20 C64 17 67 40 52 44 C42 47 39 35 48 30" fill="none" stroke="#31583f" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M13 55 C5 45 7 37 14 32 C23 39 23 48 13 55Z" fill="#80a36c"/>
+        <path d="M30 32 C25 22 29 14 37 12 C44 21 40 28 30 32Z" fill="#d96f82"/>
+        <g transform="translate(55 17)"><path d="M0 12 C-8 2 -2 -5 6 1 C12 -10 21 -4 17 5 C28 0 31 11 21 16 C29 25 18 31 10 22 C3 31 -7 24 0 16 C-9 17 -11 8 0 12Z" fill="#e69a9b"/><circle cx="10" cy="13" r="4.5" fill="#edc86b"/></g>
+        <text x="96" y="36" class="brand-type">A Vida Em Versos</text>
+        <path d="M97 49 C145 62 225 62 310 43" fill="none" stroke="#6e8f63" stroke-width="1.7" stroke-linecap="round"/>
+        <path d="M279 49 C276 37 285 31 294 34 C294 44 288 49 279 49Z" fill="#8eaa79"/>
+        <path d="M306 44 C306 32 314 28 321 30 C321 39 315 44 306 44Z" fill="#d98691"/>
+      </svg>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    <nav class="main-nav" id="main-nav" aria-label="Navegação principal">
+      <a href="/quem-sou" data-link>Quem Sou</a>
+      <a href="/por-que-criei" data-link>Por Que Criei</a>
+      <a href="/dedicatoria" data-link>Dedicatória</a>
+      <a href="/jardim" data-link>Explorar o Jardim</a>
+    </nav>
+    <div class="sound-control">
+      <button class="sound-button" id="sound-toggle" type="button" aria-pressed="false" aria-label="Ativar som ambiente">
+        <span class="sound-glyph" aria-hidden="true">♫</span><span class="sound-text">Som ambiente</span>
+      </button>
+      <label class="volume-wrap" for="volume-control"><span class="sr-only">Volume do som ambiente</span><input id="volume-control" type="range" min="0" max="100" value="24"></label>
+    </div>
+  </header>
+  <main id="conteudo" tabindex="-1"><div id="app" aria-live="polite"></div></main>
+  <footer class="site-footer">
+    <div class="footer-vine" aria-hidden="true"><svg viewBox="0 0 360 45"><path d="M2 30 C55 2 94 43 151 21 S252 2 358 27" fill="none" stroke="#7f9d6c" stroke-width="2"/><path d="M67 19 C55 2 42 7 44 20 C53 26 62 25 67 19Z M180 17 C180 2 194 -1 200 12 C195 22 187 24 180 17Z M293 18 C300 4 315 8 314 22 C305 27 297 25 293 18Z" fill="#a5bd8a"/></svg></div>
+    <p>Feito com carinho, entre palavras e caminhos de jardim.</p><a href="/" data-link>Voltar ao começo</a>
+  </footer>
+  <script src="/data/obras-fallback.js" defer></script>
+  <script src="/app.js" defer></script>
+</body>
+</html>

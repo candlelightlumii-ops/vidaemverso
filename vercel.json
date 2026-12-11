@@ -1,0 +1,9 @@
+{
+  "rewrites": [
+    { "source": "/obra/:slug", "destination": "/index.html" },
+    { "source": "/quem-sou", "destination": "/index.html" },
+    { "source": "/por-que-criei", "destination": "/index.html" },
+    { "source": "/dedicatoria", "destination": "/index.html" },
+    { "source": "/jardim", "destination": "/index.html" }
+  ]
+}
