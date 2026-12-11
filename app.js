@@ -222,7 +222,7 @@
       await audioEngine.ctx.resume();soundToggle.setAttribute('aria-pressed','true');soundToggle.setAttribute('aria-label','Silenciar som ambiente');soundToggle.querySelector('.sound-text').textContent='Som ligado';
     }
   });
-  volumeControl?.addEventListener('input', () => { if(audioEngine) audioEngine.master.gain.setTargetAtTime(Number(volumeControl.value)/100*0.22,audioEngine.ctx.currentTime,0.08); });
+  volumeControl?.addEventListener('input', () => { if(audioEngine) audioEngine.master.gain.setTargetAtTime(Number(volumeControl.value)/100*1.3,audioEngine.ctx.currentTime,0.08); });
   window.addEventListener('pagehide',stopAudio);
 
   // Renderiza imediatamente com o catálogo de segurança; o JSON continua sendo a fonte principal.
