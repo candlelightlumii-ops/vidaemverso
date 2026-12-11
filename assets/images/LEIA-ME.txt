@@ -1,0 +1,1 @@
+As cinco imagens casinha.jpg, cogumelo.jpg, playground.jpg, melancia.jpg e portao.jpg são as fotografias originais do moodboard. Adicione novas imagens do Higgsfield aqui e indique o caminho em data/obras.json.
