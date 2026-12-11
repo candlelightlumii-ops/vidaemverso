@@ -1,0 +1,386 @@
+[
+  {
+    "title": "Estrelas",
+    "text": "Sabe, esses dias eu andei me perguntando como é ser uma estrela\nHm?\nTipo, você é um astro insignificante no céu mas ainda assim num planeta chamado Terra você faz parte de poesias feitas por poetas comuns, um símbolo de alegria e imaginação e entre outras coisas variadas... Mesmo sendo nada você é especial em algum lugar \nBom eu não iria gostar de ser uma estrela.\nE por que não?\nAssim eu não teria a chance de conhecer gente nova, tipo você!\nMas e se você tiver medo de conhecer gente nova?\nEu pelo menos gostaria de ter escolhas\nEscolhas são tão complicadas...\nMas é legal se aventurar um pouco, afinal, se eu não tivesse feito as escolhas que fiz eu não teria te conhecido\nÉ você tá certa... Que bom que eu não sou uma estrela. Foi bom ter te conhecido\nMas vamos pensar por outro lado, seria legal ser uma estrela com você \nÉ... Acho que sim",
+    "slug": "estrelas-dialogo",
+    "type": "conto",
+    "image": "/assets/images/casinha.jpg",
+    "gardenPosition": {
+      "scene": "casinha",
+      "x": 72,
+      "y": 35
+    }
+  },
+  {
+    "title": "Perguntas para uma estrela",
+    "text": "Querida estrela que me acompanha para todos os lugares, por quê insistes em me observar de um lugar tão distante? Você está sempre aí... brilhando solitariamente. Será que você não se cansa minha cara, estrela? E mesmo se não me observas, à quem procuras? À quem observas? Por quê sempre tão solitária você está a brilhar? Tenho tantas perguntas minha querida estrela... e todas elas ninguém saberá responder. Porque tu és somente uma estrela, e é apenas isso que você poderá ser.",
+    "slug": "perguntas-para-uma-estrela",
+    "type": "poema",
+    "image": "/assets/images/casinha.jpg",
+    "gardenPosition": {
+      "scene": "casinha",
+      "x": 29,
+      "y": 60
+    }
+  },
+  {
+    "title": "Uma pequena conversa",
+    "text": "Olá estrela estou aqui novamente, saudações eu acho. Tem um tempo que não venho te observando mas tenho ponderado sobre algumas questões ultimamente, como por exemplo, de onde tudo isso veio? Não consigo conceber a ideia de que nossa existência veio do nada. É muito confuso mas devo entender que nenhum ser nesta Terra tenha alguma explicação que não tenha haver com religião. Não é que eu não acredite em minha religião, é que apenas não faz sentido! É por isso que converso contigo estrela, você pelo menos não julga meus pensamentos. Mas chega de falar de mim. E você estrela, o que anda pensando? Percebi que tu não estás mais sozinha neste vasto céu. Ele está bem estrelado e se me permite dizer está também muito bonito. É bom ver que agora você brilha mais alegremente! Mas quem eu quero enganar? Você é só uma estrela e estrelas não conseguem me ouvir...",
+    "slug": "uma-pequena-conversa",
+    "type": "prosa",
+    "image": "/assets/images/casinha.jpg",
+    "gardenPosition": {
+      "scene": "casinha",
+      "x": 57,
+      "y": 76
+    }
+  },
+  {
+    "title": "Vivendo",
+    "text": "Viver, uma coisa tão complicada mas também tão normal... Vivendo é que se aprende a ver as coisas de maneiras diferentes. E mesmo com tudo isso a vida de uma pessoa é única e uma experiência mágica. É importante viver, eu sei... mas as vezes viver parece ser tão difícil, não é? Mas as pessoas ao longo dos anos me ensinaram a não desistir, e isso é bom. Muito bom. \nTenho medo de viver e também tenho medo de morrer. É complicado, é uma angústia, um desconforto. Um calafrio para ser mais exato. Mas um calafrio bom, sabe? Tipo adrenalina. É importante que você viva para descobrir coisas boas, mas mesmo assim você passará por coisas ruins, é inevitável. \nViver é importante e agora eu sei disso. É por isso que escrevo, para continuar vivendo. E foi continuando a viver que eu passei por tudo que vivi e ainda irei viver. \nPor isso espero que qualquer pessoa que leia isso continue vivendo por muitos anos. \n\nViva a vida!",
+    "slug": "vivendo",
+    "type": "prosa",
+    "image": "/assets/images/casinha.jpg",
+    "gardenPosition": {
+      "scene": "casinha",
+      "x": 17,
+      "y": 43
+    }
+  },
+  {
+    "title": "Por favor, não se vá",
+    "text": "Sei que finjo que não me importo, que não ligo e não dou a mínima. Mas a verdade é que sou fraco e não sei como me proteger sobre isso. Não quero ficar sem vocês porque eu já me apeguei e eu sei que vai doer quando vocês forem embora. Então eu peço, mesmo que por um instante... Por favor, não se vá. Já lidei com tantos finais amargos ou sem sentido que não quero que isso se repita. A verdade é que não sei como seria minha vida sem vocês e essa dependência me assusta. Então novamente eu te peço... Por favor, não se vá!",
+    "slug": "por-favor-nao-se-va",
+    "type": "prosa",
+    "image": "/assets/images/casinha.jpg",
+    "gardenPosition": {
+      "scene": "casinha",
+      "x": 84,
+      "y": 57
+    }
+  },
+  {
+    "title": "Por quê?",
+    "text": "Desde que você se foi venho pensando, o que eu fiz de errado? Foi o jeito que eu falava? Era porque eu xingava muito? Talvez meu jeito de agir? Foi tudo minha culpa e eu só não percebi? \nA vida era tão mais fácil com você aqui. Você poderia ao menos me falar o que eu fiz de errado? Você só se cansou? Algo te forçou a me esquecer? \nAgora que você se foi eu só penso no que eu poderia ter feito de errado? Você poderia voltar? Eu ainda penso em você, será que você ainda pensa em mim? Eu sei lá... As vezes eu só sinto sua falta, sabe?",
+    "slug": "por-que",
+    "type": "prosa",
+    "image": "/assets/images/cogumelo.jpg",
+    "gardenPosition": {
+      "scene": "cogumelo",
+      "x": 76,
+      "y": 55
+    }
+  },
+  {
+    "title": "Sob a luz do luar",
+    "text": "Com você o mundo era mais belo, as flores desabrochavam e você sorria profundamente, algo que você quase não fazia. Era bom estar ao seu lado e ver você dançando tão graciosamente, era algo divino de se ver. \nMas agora você se foi e o luar é mais solitário do que se possa imaginar. Te amar foi algo tão doce e tão passageiro que temo o que isso possa me causar... Sinto falta do seu toque, da sua fala, do jeito que você me chamava para dançar mesmo sabendo que eu nem conseguiria te acompanhar. A maneira que você partiu foi cruel, nunca imaginei que ao tentarmos fugir da realidade você desapareceria desse jeito. Agora o que me resta é o desejo de te ver aqui comigo sob a luz do luar agarrado no meu peito.",
+    "slug": "sob-a-luz-do-luar",
+    "type": "prosa",
+    "image": "/assets/images/cogumelo.jpg",
+    "gardenPosition": {
+      "scene": "cogumelo",
+      "x": 32,
+      "y": 72
+    }
+  },
+  {
+    "title": "Um breve guia para sobreviver a desmotivação",
+    "text": "Sinceramente é algo que não sei responder. É motivo de se pensar e ponderar sobre o assunto, sabe? Por que me sinto assim sendo que tenho tudo? É realmente curioso como a mente humana é tão complexa.\n\nFascinante! \n\nGeralmente quando me sinto assim costumo respirar um pouco, ouvir uma música e escrever o que penso. É terapêutico, (pelo menos pra mim!) e eu gosto de pensar. Conversar com os outros também ajuda bastante, é agradável. Por mais que seja difícil sair desse sentimento de desmotivação é importante permanecer consciente de suas ações e procurar ajuda. \nChorar também é um ótimo caminho, mas o que fazer caso não consiga chorar? Bem, novamente devo dizer que escrever o que você sente é uma ótima solução! Talvez jogar um joguinho que você goste ou assistir um vídeo bom. \nDe qualquer forma, sair desse sentimento não é uma tarefa fácil e talvez possa demorar um bom tempo. Mas com uma boa companhia e um lugar confortável tenho certeza que tudo ocorrerá bem no final. Boa sorte pra quem precisar. \n\nContinue lutando!",
+    "slug": "guia-para-sobreviver-a-desmotivacao",
+    "type": "prosa",
+    "image": "/assets/images/cogumelo.jpg",
+    "gardenPosition": {
+      "scene": "cogumelo",
+      "x": 58,
+      "y": 36
+    }
+  },
+  {
+    "title": "Me segure",
+    "text": "As vezes eu me pego pensando em variadas coisas. Por exemplo, caso eu caísse... Você estaria lá para me segurar? \nNem eu sei se eu me seguraria se eu pudesse pra ser sincero. Isso é tão difícil de se imaginar. Porque ao mesmo tempo que eu quero que você me segure eu não quero me prender à você, sabe? \nEu quero cair e aprender mas tenho um medo quase irracional de que se eu aprender você não estará mais aqui. \nNão quero que você se vá, mas também não quero que fique aqui. Por que você não vai embora? Por que você decidiu ficar? Eu não te entendo, não te entendo, você não para de me impressionar.     \nMas um dia ou outro eu vou estar sem você e eu sei que nesse dia você não irá mais voltar.",
+    "slug": "me-segure",
+    "type": "prosa",
+    "image": "/assets/images/cogumelo.jpg",
+    "gardenPosition": {
+      "scene": "cogumelo",
+      "x": 20,
+      "y": 51
+    }
+  },
+  {
+    "title": "Amando-te",
+    "text": "Mesmo sem você, sigo te amando. \n\nMesmo não me amando de volta, sigo te amando. \n\nVocê não foi meu primeiro e nem meu último amor, mas mesmo assim sigo te amando. \n\nTe amo por você ter sido um bom momento em minha vida. \n\nTe amo por ter estado aqui. \n\nTe amo por ter existido em minha vida. \n\nMesmo nunca tendo sido sua primeira opção, sigo te amando. \n\nAcho que nunca vou conseguir te odiar,\n\nPor isso seguirei te amando.",
+    "slug": "amando-te",
+    "type": "poema",
+    "image": "/assets/images/playground.jpg",
+    "gardenPosition": {
+      "scene": "playground",
+      "x": 26,
+      "y": 53
+    }
+  },
+  {
+    "title": "Ainda falo com estrelas",
+    "text": "Ainda falo com estrelas. \n\nNão sei o por quê ou como começou\n\nSó sei que ainda falo com estrelas. \n\nSerá que é porque eu acredito que elas me respondam? \n\nOu isso teria outra razão? \n\nNão sei dizer ao certo... \n\nSó sei que ainda falo com estrelas.",
+    "slug": "ainda-falo-com-estrelas",
+    "type": "poema",
+    "image": "/assets/images/playground.jpg",
+    "gardenPosition": {
+      "scene": "playground",
+      "x": 76,
+      "y": 27
+    }
+  },
+  {
+    "title": "Sobre o amor",
+    "text": "O que é o amor se não o mais puro dos sentimentos? \n\nUm sentimento de paz e felicidade, a mais pura paixão e adrenalina...  \n\nO amor é algo realmente infinito. \n\nAlgo que eu nunca esperaria sentir até perceber que você se foi. \n\nO amor foi algo tão bonito, \n\nMas tão passageiro,\n\nQue nunca pensei que o amor também poderia ser tão melancólico.\n\nMas mesmo assim prefiro celebrar o amor,\n\nPor que foi bom quando você estava aqui. \n\nObrigado por tudo, querida. \n\n~ 💕",
+    "slug": "sobre-o-amor",
+    "type": "poema",
+    "image": "/assets/images/playground.jpg",
+    "gardenPosition": {
+      "scene": "playground",
+      "x": 70,
+      "y": 68
+    }
+  },
+  {
+    "title": "Cansaço",
+    "text": "Sinto-me cansado ultimamente\n\nNão sei dizer por quê\n\nNão sei dizer qual a razão\n\nSó sei que sinto-me cansado. \n\nEmbora eu não tenha motivos para estar\n\nApenas sinto-me cansado. \n\nEstou cansado de estar cansado\n\nSe é que isso faz algum sentido... \n\nApenas sei que sinto-me cansado. \n\nE não tem como escapar disso.",
+    "slug": "cansaco",
+    "type": "poema",
+    "image": "/assets/images/playground.jpg",
+    "gardenPosition": {
+      "scene": "playground",
+      "x": 43,
+      "y": 80
+    }
+  },
+  {
+    "title": "Poesia",
+    "text": "De tantas pessoas naquela simples sala\nA amizade mais valiosa que encontrei foi a tua.\n\nEmbora não sejamos mais amigos, não guardo rancor\n\nPor que sei que todas as palavras que me dissestes enquanto estávamos juntos vieram com amor\n\nÉ por isso que de todas as pessoas daquela sala\nA mais importante pra mim foi você.\n\nPor que mesmo não sendo mais seu amigo, eu gostei de estar à sua mercê.",
+    "slug": "poesia",
+    "type": "poema",
+    "image": "/assets/images/melancia.jpg",
+    "gardenPosition": {
+      "scene": "melancia",
+      "x": 65,
+      "y": 28
+    }
+  },
+  {
+    "title": "Amar",
+    "text": "Amar é tão complicado. É algo tão misterioso que não sei como é amar. Embora em minhas fantasias todos os meus personagens saibam o que é o amor, a falta desse sentimento em seu criador é algo extremamente evidente. \nNão é a mesma coisa que amar seus amigos ou parentes. Não é como amar um irmão ou um animal de estimação. É o amor verdadeiro, tipo aqueles que você vê em filmes. \nEu queria saber como amar, pois pelo que parece todos a minha volta já sabem como. É estranho ser o único da minha idade que não tem a menor ideia do que é o amor, ou melhor dizendo, o que é verdadeiramente amar. \nO quão estranho é para um poeta falar sobre o amor sem nem ao menos ter se apaixonado? É como se eu estivesse loucamente apaixonado pela ideia de um sentimento que eu nunca senti. E isso é tão confuso que não consigo imaginar como será a primeira vez que eu me apaixonar. Será que um dia eu irei me apaixonar? \nTodos me falam pra esperar, mas será mesmo que eu consigo esperar tanto tempo assim? Não é como eu pudesse me forçar a me apaixonar por alguém, pois sei que não é assim que funciona. Mas é tão cansativo ver as pessoas vivendo algo que parece ser tão distante pra mim. Eu apenas... Eu apenas estou cansado disso tudo.",
+    "slug": "amar",
+    "type": "prosa",
+    "image": "/assets/images/melancia.jpg",
+    "gardenPosition": {
+      "scene": "melancia",
+      "x": 28,
+      "y": 64
+    }
+  },
+  {
+    "title": "Sentimento",
+    "text": "Sabe... As vezes você me faz sentir como se eu fosse um monstro. Como alguém que não merece ser amado por algo ou por alguém. \nMas ai eu lembro que um dia eu não vou mais precisar de você. E são nesses momentos que eu sorrio novamente.",
+    "slug": "sentimento",
+    "type": "prosa",
+    "image": "/assets/images/melancia.jpg",
+    "gardenPosition": {
+      "scene": "melancia",
+      "x": 78,
+      "y": 72
+    }
+  },
+  {
+    "title": "Meu Sol",
+    "text": "De tantas pessoas nesse mundo, a mais importante para mim é você\n\nSeu toque, meu Sol, me transformou num pecador\n\nE sim, meu amor, eu quero provar o meu valor. \n\nEntão, meu Sol, me leve ao céu com você, me mostre que as estrelas também merecem o seu calor\n\nPois não sei o que seria de mim sem seu sorriso\n\nE eu me pego acordado apenas lembrando do teu riso. \n\nSeu toque é hipnotizante, seu olhar tão sufocante, \n\nE aqui, como uma mera estrela, sonho em ser o teu amante. \n\nQuero banhar-me na sua presença, o beijar todos os dias, quero estar a sua mercê. \n\nMesmo que isso me mate, mesmo que o amor me maltrate, sei que preciso de você. \n\nMas todos sabemos que por mais que eu tente, uma estrela nunca alcançará a luz de um astro assim. \n\nE mesmo que eu tente muito, sei que em todos os universos, nosso amor terá um fim. \n\nPois afinal, nosso amor é simples, a história de uma estrela e seu belo Sol\n\nUma história de um naufrágo perdido sem o seu farol, \n\nOu então como um peixe azarado que ficou preso bem no seu anzol, \n\nTalvez como um corpo gelado, apenas a procura de um cachecol, \n\nMas sei que a história termina com uma estrela longe do seu Sol.",
+    "slug": "meu-sol",
+    "type": "poema",
+    "image": "/assets/images/melancia.jpg",
+    "gardenPosition": {
+      "scene": "melancia",
+      "x": 49,
+      "y": 44
+    }
+  },
+  {
+    "title": "Banal",
+    "text": "O amor é banal. \nSim, o amor é banal. \nÉ uma poesia que já se tornou igual\nPorque todos sabem: o amor é banal. \n\nO amor é banal, sim disso eu sei\nEm uma terra sem amor, ele já não é mais lei\nÉ como um castelo, mas sem um rei\nO amor é banal, é uma terra sem lei. \n\nO amor é banal, sim, está confirmado\nNessa terra sem lei o amor foi descartado\nE pouco te importa se passo noites acordado\nO amor é banal, e ele foi anulado",
+    "slug": "banal",
+    "type": "poema",
+    "image": "/assets/images/portao.jpg",
+    "gardenPosition": {
+      "scene": "portao",
+      "x": 79,
+      "y": 32
+    }
+  },
+  {
+    "title": "Ainda falo com estrelas",
+    "text": "Ainda falo com estrelas\nSim, ainda falo com elas\nFalo sobre o que perdi\nE como dói te deixar ir \n\nFalo sobre o meu passado, \nDe todo o tempo que por ti fui abraçado\nAbraçado por algo vazio\nE agora sem ti, já não sinto tanto frio\n\nAinda te amo, isso é bem claro\nMas agora sem ti, não viverei sempre acordado\nPois já cansei de ser teu eterno vassalo\nE pelo seu amor não me tornarei escravo\n\nMas eu te juro, oh, meu ex amor\nQue de ti, jamais guardarei rancor\nVocê me fez sentir coisas, que por muito tempo não senti\nE é por isso, querida, que hoje te deixo ir.",
+    "slug": "ainda-falo-com-estrelas-2",
+    "type": "poema",
+    "image": "/assets/images/portao.jpg",
+    "gardenPosition": {
+      "scene": "portao",
+      "x": 24,
+      "y": 60
+    }
+  },
+  {
+    "title": "Desabafo em prosa",
+    "text": "Na vida, eu nunca fui tão romântico\nFlertava por diversão, nada tão sério\nCom você não foi diferente\nOu melhor, não era pra ser. \n\nVocê virou meu mundo de ponta cabeça\nDe repente minhas palavras não tinham sentido\nMinha língua ficou presa, minha voz não saía\nE o pior de tudo? Você nem percebia\n\nTodo meu esforço\nToda minha paixão\nToda minha angústia\nTudo por você. \n\nE eu nem sei por que me submetia\nEu sabia que você não sentia o mesmo\nMas mesmo assim eu esperava\nPor que você era tudo. \n\nTudo e nada ao mesmo tempo. \n\nMeus poemas se voltavam à ti\nMeus pensamentos? Dedicavam-se à ti\nMinhas palavras já não tinham sentido\nE até hoje não sei por que escrevi isso\n\nSonhava, ou melhor, sonho sobre nós\nSonhava que me confessava\nSonhei que você dizia sim\nE sonho que eu esqueça isso\n\nPor que as vezes é melhor deixar ir. \n\nNunca tive sorte no amor\nMas dizer isso é exagero\nAté por que não vivi tanto\nIsso deve ser desespero. \n\nNo ar sente-se o romance\nMas o cupido insiste em errar\nSeria este o mal do século? \nOu seria isso só parte de amar? \n\nMas enfim, falo demais, penso demais\nE definitivamente te amo demais.",
+    "slug": "desabafo-em-prosa",
+    "type": "prosa",
+    "image": "/assets/images/portao.jpg",
+    "gardenPosition": {
+      "scene": "portao",
+      "x": 71,
+      "y": 76
+    }
+  },
+  {
+    "title": "Amor de mãe",
+    "text": "Que cresçam os novos amores\nQue cantem os novos louvores\nQue nas ruas plantem mais flores\nE que semeiem os teus valores\n\nTuas mensagens a mim ensinadas\nNo futuro serão repassadas\nPois foi tu, oh mãe amada\nQuem me guiou nesta jornada\n\nCada pedaço por qual caminhei\nAcredito, não não, eu sei\nFoi a senhora quem me acompanhou\nFoi a senhora quem me criou\n\nSinto orgulho de ser tua prole\nSinto orgulho de te dizer \"mãe\"\nSinto orgulho, pois sou sua filha\nSinto orgulho por que és minha mãe\n\nE mesmo com altos e baixos\nNunca neguei nossa relação\nPois mesmo brigando e xingando\nSou tua filha nessa encarnação\n\nObrigada, oh mãe querida\nPor ser um exemplo de amor e ternura\nObrigada, novamente, mãezinha\nPor cuidar de mim com tanta doçura\n\nE mesmo em poucas palavras\nE singelas linhas poéticas\nQuero que saiba o quanto te amo\nQuero que saiba que eu te venero\n\nTe amo, mãezinha amada\nObrigada por estar aqui\nTe desejo um ótimo dia\nE saiba que adoro te ver sorrir\n\nFeliz dia das Mães! \n- Dez de Maio de 2026",
+    "slug": "amor-de-mae",
+    "type": "poema",
+    "image": "/assets/images/portao.jpg",
+    "gardenPosition": {
+      "scene": "portao",
+      "x": 40,
+      "y": 43
+    }
+  },
+  {
+    "title": "Tragédia",
+    "text": "Nas telas, se passam notícias\nNas janelas, só vejo desgraças\nNas calçadas, dejetos largados\nNas ruas, jogadas as traças\n\nO crime é crescente, é enorme\nTão grande e também tão imundo\nTão grande quanto os profetas\nQue se dizem ser donos do mundo\n\nNas escolas não se ensina nada\nA não ser pura obediência\nO silêncio deve ser seguido\nSe quiser ter uma inocência\n\nSeria essa a vida? \nUma cruel e injusta comédia? \nSeria então, tão doida? \nEssa grande, grande tragédia? \n\nNão se fala mais de outra coisa\nOutro assunto jamais se escuta\nMas há mais notícias nas telas\nRepletas de coisas fajutas\n\nSe o mundo é assim tão divino\nPor que sinto-me tão solitária? \nTal qual uma entrada infernal\nOnde a esperança foi abandonada? \n\nBusco, então, a tal perdição\nQue por outros já foi encontrada\nTal qual um louco, um Adão\nCuja mão lhe foi recusada\n\nMe perco nesse universo\nSem rumo caminho a sós\nMas na gramática nem isso é correto\nPor que nessa vida não existe um \"nós\"\n\nE enquanto esses versos se estendem\nQuero falar algo poético\nAlgo profundo que então, de repente\nDeixe o leitor boquiaberto\n\nMas enfim, devo terminar\nPois todo poema deve acabar\nE mesmo que sem um sentido\nO final deve ressaltar\n\nEntão que ressaltem as telas, janelas\nQue ressaltem os crimes, o mau\nQue ressaltem profetas imundos\nE que ressaltem esse eterno caos",
+    "slug": "tragedia",
+    "type": "poema",
+    "image": "/assets/images/portao.jpg",
+    "gardenPosition": {
+      "scene": "portao",
+      "x": 55,
+      "y": 87
+    }
+  },
+  {
+    "title": "Tudo é arte",
+    "text": "Desde a escrita sem rima\nProsas desajeitadas\nPoemas com um só verso\nOu falas sequer recitadas\nPois tudo é poema\nA vida é poesia\nSeja ela uma prosa\nOu poesia vazia\nTudo ao redor é arte\nMas não consigo provar\nAté porque nesse mundo\nArte é pra quem sabe olhar\nA arte é confusa\nUma pintura sequer\nSeja ela um conceito\nOu escultura qualquer\nA arte é volátil\nE volátil é tudo\nA arte é confusa\nE confuso é o mundo",
+    "slug": "tudo-e-arte",
+    "type": "poema",
+    "image": "/assets/images/casinha.jpg",
+    "gardenPosition": {
+      "scene": "casinha",
+      "x": 42,
+      "y": 24
+    }
+  },
+  {
+    "title": "Continuar",
+    "text": "Mais um ano começa\nE com mais uma promessa\nVou vivendo a vida a vagar\nCom paciência na alma\nUm semblante de calma\nVou seguindo bem devagar\nCada passo a frente\nMais um verso na mente\nVou parando pra respirar\nPois a vida é um poema\nCada um com um dilema\nE eu só quero continuar",
+    "slug": "continuar",
+    "type": "poema",
+    "image": "/assets/images/casinha.jpg",
+    "gardenPosition": {
+      "scene": "casinha",
+      "x": 14,
+      "y": 82
+    }
+  },
+  {
+    "title": "Escrevo-te vazias linhas",
+    "text": "Escrevo-te vazias linhas, um poema sem versos ou sequer poesia. Escrevo-te linhas tortas, uma prosa confusa sem linhas ou voltas. Escrevo-te um texto, protesto, uma poesia que sequer consenti. Escrevo-te linhas vazias, como uma mórbida tumba do que já perdi.",
+    "slug": "escrevo-te-vazias-linhas",
+    "type": "poema",
+    "image": "/assets/images/cogumelo.jpg",
+    "gardenPosition": {
+      "scene": "cogumelo",
+      "x": 45,
+      "y": 18
+    }
+  },
+  {
+    "title": "Setembro",
+    "text": "Não há sentido na vida\nMas mesmo assim eu vou lutar\nPorque mesmo quando tudo doia\nEu recusei a fraquejar\nEu chorei, eu admito\nMas já cansei de rastejar\nPorque o mundo não é bonito\nMas isso eu sei que vai mudar\nEntão espero, que se dane\nPorque aqui eu vou ficar\nE mesmo que essa dor não sane\nEu continuo a respirar\nE sinceramente, eu tô cansado\nE eu só quero descansar\nMas mesmo assim eu sigo em frente\nNão há motivos pra parar\nEntão não pare, nem um segundo\nNão são os outros que definem seu mundo\nE siga em frente, se movimente\nPorque a vida muda de repente",
+    "slug": "setembro",
+    "type": "poema",
+    "image": "/assets/images/cogumelo.jpg",
+    "gardenPosition": {
+      "scene": "cogumelo",
+      "x": 86,
+      "y": 83
+    }
+  },
+  {
+    "title": "Irmã",
+    "text": "Para você, minha cara irmã\nUma poesia para todos os dias\nEm homenagem a ti, minha felicidade\nUm amor sem maldade, ou melancolia\nPara este dia, assim como os outros\nQuero que lembre-se de respirar\nQuero que lembre de todo o carinho\nE de todo o amor que querem lhe dar\nMas que também nunca se esqueça\nDos seus aperreios, das noites a chorar\nPois ao lembrar olhe para si\nE então veja o que conseguiu superar\nQuero que reviva as lembranças\nAs boas, as mansas, as que estão por aí\nE também que reviva o passado\nMas que não se assuste pelo que está por vir\n\"Paciência, filha\" ela dizia\nMas você já sabe quem está aqui\nE ao te escrever estas linhas\nVocê já sabe que ela está a sorrir\nEntão, irmã, não se assuste\nPois assim como eu, iremos mudar\nE irmã, novamente repito\nEstaremos unidas até em outro lar\nPor isso, ao seu pedido\nTalvez exigência,\nMas cá estou eu\nTe escrevo singelas linhas\nComo uma homenagem\nPelo que viveu",
+    "slug": "irma",
+    "type": "poema",
+    "image": "/assets/images/playground.jpg",
+    "gardenPosition": {
+      "scene": "playground",
+      "x": 55,
+      "y": 18
+    }
+  },
+  {
+    "title": "Natal",
+    "text": "Em homenagem às festividades, ao companheirismo e as amizades\nEm homenagem aos que se foram, e também àqueles que clamam socorro\nEm homenagem à quem esteve aqui, pois foram os motivos por quais vivi\nE agradeço a cada amizade, pois com vocês vi a felicidade\nE obrigada por estarem comigo, guardarei com carinho cada momento vivido\nQue tenhamos um ótimo natal, e que logo venha um próspero carnaval!",
+    "slug": "natal",
+    "type": "poema",
+    "image": "/assets/images/playground.jpg",
+    "gardenPosition": {
+      "scene": "playground",
+      "x": 88,
+      "y": 46
+    }
+  },
+  {
+    "title": "Fúria",
+    "text": "Mais um dia, só mais outra perda\nOutra garota, mais uma indefesa\nCom garras e gritos lutou bravamente\nMas foi tudo em vão, garota inocente\nTeus risos, tuas falas, do que adiantou?\nMulheres, crianças, teu mundo mudou\nNas florestas se escondem, mas então de repente\nMais uma, mais uma, já não é tão urgente\nOs números sobem, os casos crescem\nE todos os dias mais mulheres se perdem\nÉ isso que ganham por não fazer o que pedem?\nOu seria forçado esse veneno que bebem?",
+    "slug": "furia",
+    "type": "poema",
+    "image": "/assets/images/melancia.jpg",
+    "gardenPosition": {
+      "scene": "melancia",
+      "x": 14,
+      "y": 24
+    }
+  },
+  {
+    "title": "Respirar",
+    "text": "Olhe o céu de vez em quando\nE aprecie o quão belo é\nRespire e se encontre pensando\n\"Quais foram as vezes que tive fé?\"\nPois já diziam os velhos ditados,\nHá males que vem para o bem\nE mesmo que muito pesados\nA ajuda sempre vem\nSeja você maior de idade\nOu apenas um bebê\nAbandone sua vaidade\nPois não se há tempo a perder\nPois só na vida se arrisca\nE hoje eu vou arriscar\nPois já cansei de ouvir \"desista!\"\nJá me cansei de reclamar\nPor isso contarei pro mundo\nTudo que vi por aqui\nTudo o que tenho de bom\nE tudo aquilo que sofri\nPois de vivência tenho várias\nE todas elas vou declamar\nMas vou com calma, vou sem pressa\nPra dar tempo de respirar",
+    "slug": "respirar",
+    "type": "poema",
+    "image": "/assets/images/melancia.jpg",
+    "gardenPosition": {
+      "scene": "melancia",
+      "x": 88,
+      "y": 18
+    }
+  },
+  {
+    "title": "Pressa",
+    "text": "Na memória, o tempo volta\nNa cabeça, o tempo gira\nCom a chuva, o tempo muda\nCom você, o tempo fica\nPara o tempo, o tempo para\nPara o mar, o tempo nada\nE para mim, o tempo segue\nMas para a vida, o tempo acaba\nNo relógio toca a hora\nPois já tenho que correr\nTenho que ir, e ir agora\nNão há mais tempo a perder",
+    "slug": "pressa",
+    "type": "poema",
+    "image": "/assets/images/portao.jpg",
+    "gardenPosition": {
+      "scene": "portao",
+      "x": 45,
+      "y": 18
+    }
+  },
+  {
+    "title": "Apocalipse",
+    "text": "Nas ruas, poetas perdidos\nNas casas, somente bandidos\nNos dejetos, só os oprimidos\nE no poder, apenas malditos\nVagabundos bebem adoidados\nOs fracos coitados ficam sem cuidados\nIdiotas sonham acordados\nE os loucos na rua estão desesperados\nO pânico consome o mundo\nO caos reina como um submundo\nNem inferno era assim tão imundo\nEnfim o buraco, um buraco sem fundo",
+    "slug": "apocalipse",
+    "type": "poema",
+    "image": "/assets/images/portao.jpg",
+    "gardenPosition": {
+      "scene": "portao",
+      "x": 88,
+      "y": 68
+    }
+  }
+]
